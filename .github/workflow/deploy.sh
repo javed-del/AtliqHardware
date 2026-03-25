@@ -22,7 +22,7 @@ jobs:
 
       - name: Upload .py files to S3
         run: |
-          aws s3 cp . s3://atliq-hardwaes/scripts/\
+          aws s3 cp . s3://atliq-hardwares/scripts/\
             --recursive \
             --exclude "*" \
             --include "*.py"
